@@ -1,0 +1,27 @@
+# Camera originals, exports and recovery scratch files
+*.[mM][dD][tT]
+*.[mM][oO][vV]
+*.[mM][pP]4
+*.[mM]4[vV]
+*.[aA][vV][iI]
+*.[mM][kK][vV]
+*.[wW][aA][vV]
+*.part
+*.zip
+*.log
+
+# Local development
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
